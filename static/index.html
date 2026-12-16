@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SmartToll Pay — UPI, Paytm Wallet &amp; FASTag Async Toll System</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Mobile backdrop -->
+    <div id="sidebar-backdrop" class="sidebar-backdrop"></div>
+
+    <!-- Sidebar Navigation -->
+    <aside id="sidebar" class="sidebar">
+      <div class="brand">
+        <div class="brand-logo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+            <path d="M2 17l10 5 10-5"/>
+            <path d="M2 12l10 5 10-5"/>
+          </svg>
+        </div>
+        <div>
+          <div class="brand-title">SmartToll Pay</div>
+          <div class="brand-subtitle">UPI • Wallet • FASTag</div>
+        </div>
+      </div>
+
+      <nav class="nav-menu" aria-label="Main Navigation">
+        <button class="nav-item active" data-view="dashboard">
+          <span class="nav-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="3" width="7" height="9" rx="1"/>
+              <rect x="14" y="3" width="7" height="5" rx="1"/>
+              <rect x="14" y="12" width="7" height="9" rx="1"/>
+              <rect x="3" y="16" width="7" height="5" rx="1"/>
+            </svg>
+          </span>
+          <span>User Dashboard</span>
+        </button>
+
+        <button class="nav-item" data-view="plaza">
+          <span class="nav-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 17H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-1"/>
+              <polygon points="12 15 17 21 7 21 12 15"/>
+            </svg>
+          </span>
+          <span>Toll Plaza Simulator</span>
+          <span class="nav-pill">Live</span>
+        </button>
+
+        <button class="nav-item" data-view="wallet">
+          <span class="nav-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M20 7H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2Z"/>
+              <path d="M16 14h2"/>
+              <path d="M6 7V5a2 2 0 0 1 2-2h10"/>
+            </svg>
+          </span>
+          <span>Wallet &amp; UPI</span>
+        </button>
+
+        <button class="nav-item" data-view="transactions">
+          <span class="nav-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+              <polyline points="14 2 14 8 20 8"/>
+              <line x1="16" y1="13" x2="8" y2="13"/>
+              <line x1="16" y1="17" x2="8" y2="17"/>
+            </svg>
+          </span>
+          <span>Transactions</span>
+        </button>
+
+        <button class="nav-item" data-view="denylist-cache">
+          <span class="nav-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            </svg>
+          </span>
+          <span>Denylist &amp; Cache</span>
+        </button>
+
+        <button class="nav-item" data-view="admin">
+          <span class="nav-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="3"/>
+              <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+            </svg>
+          </span>
+          <span>Admin Control</span>
+        </button>
+
+        <button class="nav-item" data-view="architecture">
+          <span class="nav-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="18" cy="5" r="3"/>
+              <circle cx="6" cy="12" r="3"/>
+              <circle cx="18" cy="19" r="3"/>
+              <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/>
+              <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
+            </svg>
+          </span>
+          <span>System Design &amp; Tests</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="sidebar-card">
+          <div class="sidebar-card-label">Payment Queue Worker</div>
+          <div id="sidebar-worker-status" class="sidebar-status-row">
+            <span class="dot dot-green"></span>
+            <span>Active • 0 queued</span>
+          </div>
+        </div>
+        <div class="sidebar-card">
+          <div class="sidebar-card-label">FASTag Edge Network</div>
+          <div id="sidebar-net-status" class="sidebar-status-row">
+            <span class="dot dot-green"></span>
+            <span>Online • Cache Fresh</span>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <div class="main-wrap">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button id="mobile-menu-btn" class="icon-btn mobile-only" aria-label="Toggle Menu">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="3" y1="12" x2="21" y2="12"/>
+              <line x1="3" y1="6" x2="21" y2="6"/>
+              <line x1="3" y1="18" x2="21" y2="18"/>
+            </svg>
+          </button>
+          <div>
+            <h1 id="page-title" class="page-title">User Dashboard</h1>
+            <p id="page-subtitle" class="page-subtitle">Real-time FASTag wallet, UPI &amp; asynchronous toll overview</p>
+          </div>
+        </div>
+
+        <div class="topbar-right">
+          <button id="topbar-connectivity-toggle" class="status-chip online" title="Toggle Internet Connectivity (Online / Offline)">
+            <span class="dot"></span>
+            <span id="topbar-connectivity-text">Internet: Online</span>
+          </button>
+          <div id="topbar-cache-chip" class="status-chip fresh">
+            <span id="topbar-cache-text">Cache: Fresh</span>
+          </div>
+          <div class="user-pill">
+            <div class="avatar">AS</div>
+            <div class="user-pill-info">
+              <div id="topbar-user-name" class="user-pill-name">Aarav Sharma</div>
+              <div id="topbar-fastag-id" class="user-pill-sub">FASTAG-MH12-8841</div>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Global Cache Warning Banner -->
+      <div id="global-warning-banner" class="alert-banner hidden">
+        <span class="alert-icon">⚠️</span>
+        <span id="global-warning-text"></span>
+        <button id="banner-sync-btn" class="btn btn-sm btn-outline-light">Refresh Cache</button>
+      </div>
+
+      <!-- Main View Container -->
+      <main id="view-container" class="view-container"></main>
+    </div>
+  </div>
+
+  <!-- Toast / SMS Notification Stack -->
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/charts.js"></script>
+  <script src="/js/plaza.js"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>
