@@ -69,3 +69,11 @@ python app.py
 ```
 Then open your browser at:
 `http://127.0.0.1:5050`
+
+<img width="1917" height="1012" alt="Screenshot 2026-12-15 221503" src="https://github.com/user-attachments/assets/8917eb96-97fb-461f-b0fc-1631feaa4db0" />
+<img width="1917" height="1015" alt="Screenshot 2026-12-15 221443" src="https://github.com/user-attachments/assets/a1c6d827-e165-4cb3-bcf8-c6cc7fa67ac3" />
+<img width="1917" height="1025" alt="Screenshot 2026-12-15 221424" src="https://github.com/user-attachments/assets/6f50f7a5-d307-4e9e-8a17-10298cb4d4c7" />
+<img width="1917" height="1012" alt="Screenshot 2026-12-15 221414" src="https://github.com/user-attachments/assets/a4b19538-bb1d-47f7-b9d9-6f5882166b42" />
+<img width="1917" height="1017" alt="Screenshot 2026-12-15 221400" src="https://github.com/user-attachments/assets/9fd3b84b-3695-4ff8-b978-4ea8bae4e8e5" />
+<img width="1906" height="1015" alt="Screenshot 2026-12-15 221347" src="https://github.com/user-attachments/assets/9713d490-2502-4a6e-a52c-7ed3a7d925c4" />
+<img width="1907" height="1013" alt="Screenshot 2026-12-15 221333" src="https://github.com/user-attachments/assets/d009996f-ba0b-4b94-9fa5-a8a06b8ea891" />
